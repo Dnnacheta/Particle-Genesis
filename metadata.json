@@ -1,0 +1,7 @@
+{
+  "name": "Particle Genesis",
+  "description": "A real-time, hand-tracking powered 3D particle system. Shape and manipulate 50,000 particles using hand gestures.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
